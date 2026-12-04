@@ -111,11 +111,7 @@ The four legs should now extend downward from the tabletop.
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
-<img width="1225" height="571" alt="Screenshot 2026-12-02 212743" src="https://github.com/user-attachments/assets/2cad520b-eaed-49f7-abe5-ff2f46ecfd4e" />
-
-## RESULT
- Above model created successfully
-
+<img width="937" height="665" alt="Screenshot 2026-12-04 151509" src="https://github.com/user-attachments/assets/59a35bc3-0d4d-4274-8f26-64b84e25125e" />
 
 
 ## RESULT:
